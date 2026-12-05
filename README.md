@@ -1,15 +1,15 @@
-# briopick 공식 홈페이지 · 무료 도구함
+# briopick 공식 홈페이지 · AEO·SEO 최적화 랜딩
 
 GitHub Pages로 운영하는 `briopick` 공식 사이트입니다.
 
-- 메인(홍보 랜딩): **https://wiryr.github.io/briopick/**
-- 무료 도구함: **https://wiryr.github.io/briopick/tools/** (예전 주소 `/tools.html`은 `/tools/`로 이동)
+- 메인(홍보 랜딩): **https://wiryr.github.io/briopick/** — 네이버·카카오·당근 AEO·SEO 최적화 메시지 중심
+- 무료 도구함: **https://wiryr.github.io/briopick/tools/** (예전 주소 `/tools.html`은 `/tools/`로 이동) — 메인 홈페이지에서는 링크를 빼 두었습니다. 주소는 그대로 살아 있습니다.
 
 ## 폴더 구성
 
 ```
 deploy-briopick/
-├── index.html              메인 홍보 랜딩 (히어로·3채널 전략·4주 프로세스·요금제·FAQ·QR)
+├── index.html              메인 홍보 랜딩 (히어로·3채널 전략·AEO·SEO·4주 프로세스·요금제·FAQ·QR)
 ├── tools/
 │   └── index.html          무료 마케팅 도구함 (사진 세탁기 · 플레이스 문구 조합기)
 ├── tools.html              /tools/ 로 보내는 리다이렉트 (북마크·링크 호환)
